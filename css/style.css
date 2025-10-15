@@ -59,3 +59,15 @@ nav{
     background-color: #FFC107 !important;
     color: white !important;
 }
+@media (max-width:760px) {
+    .login{
+        width: 70% !important;
+        position: absolute;
+        left: 15%;
+    }
+    #welcome{
+        width: 70% !important;
+        position: absolute;
+        left: 15%;
+    }
+}
