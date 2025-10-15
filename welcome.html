@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+    <main>
+<section class="vh-100">
+    <nav class="navbar bg-body-tertiary" style="background-color: #24353F !important;">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white" style="margin-left: 13% !important;">SMART LOGIN</a>
+    <a  id="out" href="./index.html" class="text-decoration-none text-secondary btn border-warning" style="margin-right: 13% !important;">Logout</a>
+    
+  </div>
+</nav>
+    <div id="welcome" class="login text-center pt-5 d-flex justify-content-center">
+        <h1>Welcome</h1>
+        <h1 id="thename" class="ms-3"></h1>
+        
+    </div>
+</section>
+</main>
+
+
+<script>
+  var user =  localStorage.getItem("nameinput")
+   document.getElementById("thename").innerHTML = user
+    
+</script>
+
+
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>
