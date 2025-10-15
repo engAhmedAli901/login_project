@@ -28,7 +28,23 @@ SignUpbtn.addEventListener('click' , function(){
 }
     else if(mailregex.test(InputMail.value)){
         document.getElementById("success").classList.remove("d-none")
+        document.getElementById("wrong").classList.add("d-none") 
+        document.getElementById("incorrect").classList.add("d-none")
+        document.getElementById("exists").classList.add("d-none")
+        if(exist()==false){
+            document.getElementById("exists").classList.remove("d-none")
+            document.getElementById("success").classList.add("d-none")
+        }
+        else{
+            add_details()
         localStorage.setItem("logininputs" , JSON.stringify(loginArray))
+        }
+    }
+    else{
+        document.getElementById("success").classList.add("d-none")
+        document.getElementById("wrong").classList.add("d-none") 
+        document.getElementById("incorrect").classList.remove("d-none")
+        document.getElementById("exists").classList.add("d-none")
     }
 })
 
@@ -47,5 +63,14 @@ function check(){
         document.getElementById("wrong").classList.add("d-none")  
     }
     }
+}
+
+
+function exist(){
+    for(var i=0 ; i<loginArray.length ; i++){
+            if(InputMail.value==loginArray[i].mail){
+                 return false ;
+            }
+        }
 }
 
